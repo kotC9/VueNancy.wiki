@@ -26,7 +26,10 @@ In this article, we will look at the configuration of what data will be allowed 
 There are overrided method `ApplicationStartup` how unsurprisingly, called on startup.
 
 In method `AllowAccessToConsumingSite` in this method are defined HTTP headers:
+
 `x.Response.Headers.Add("Access-Control-Allow-Origin", "*");` indicates what the response can be shared with all origins
+
 `x.Response.Headers.Add("Access-Control-Allow-Methods", "POST,GET");` allows only `GET` and `POST` methods
+
 `x.Response.Headers.Add("Access-Control-Allow-Headers", "Content-type");`  indicate "Content-type" HTTP header can be used during the actual request.
  
