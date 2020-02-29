@@ -2,4 +2,5 @@
 2. [Bootstrapper](https://github.com/kotC9/VueNancy/wiki/Bootstrapper)
 3. Responses
    * [Response as file(s)](https://github.com/kotC9/VueNancy/wiki/Response-as-file(s))
+   * [Create own response](https://github.com/kotC9/VueNancy/wiki/Create-own-response)
 4. [Webhooks](https://github.com/kotC9/VueNancy/wiki/Webhooks)
