@@ -1,4 +1,4 @@
-In this project I want to show how you can use one of the modern web frameworks (in this case Vue, but you can use for example, Angular or React) for frontend and NancyFx for backend. Basically this template is an alternative to Asp.net + vue.js, where extra features of asp.net are not needed.
+In this project I want to show how you can use one of the modern web frameworks (in this case Vue, but you can use, for example Angular or React) for frontend and NancyFx for backend. Basically this template is an alternative to Asp.net + vue.js, where extra features of asp.net are not needed.
 
 ## NancyFx?
 Nancy is a lightweight, low-ceremony, framework for building HTTP based services on .NET Framework/Core and Mono. This is a fairly easy to learn, but powerful and flexible framework. 
