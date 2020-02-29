@@ -33,3 +33,7 @@ In method `AllowAccessToConsumingSite` in this method are defined HTTP headers:
 
 `x.Response.Headers.Add("Access-Control-Allow-Headers", "Content-type");`  indicate "Content-type" HTTP header can be used during the actual request.
  
+2. Add class instance in `Main()`:
+```csharp
+using var host = new NancyHost(new Bootstrapper(), configuration, bindUrl);
+```
