@@ -5,3 +5,4 @@
    * [Create own response](https://github.com/kotC9/VueNancy/wiki/Create-own-response)
 4. [Parsing multipart/form-data](https://github.com/kotC9/VueNancy/wiki/Parsing-form-data)
 5. [Long polling](https://github.com/kotC9/VueNancy/wiki/Long-polling)
+6. [Create desktop app (WIP)](https://github.com/kotC9/VueNancy.Desktop)
