@@ -4,4 +4,4 @@
    * [Response as file(s)](https://github.com/kotC9/VueNancy/wiki/Response-as-file(s))
    * [Create own response](https://github.com/kotC9/VueNancy/wiki/Create-own-response)
 4. [Parsing multipart/form-data](https://github.com/kotC9/VueNancy/wiki/Parsing-form-data)
-5. [Webhooks](https://github.com/kotC9/VueNancy/wiki/Webhooks)
+5. [Long polling](https://github.com/kotC9/VueNancy/wiki/Long-polling)
